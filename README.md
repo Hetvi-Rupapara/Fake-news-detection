@@ -1,5 +1,6 @@
 # Fake-news-detection
 Fake News Detection using linguistic and semantic features
+
 Overview
 
 Fake News Detection is a machine learning project designed to classify news articles as Fake or Real using Natural Language Processing (NLP) and machine learning techniques.
